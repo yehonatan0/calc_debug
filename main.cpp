@@ -74,6 +74,7 @@ try
 			}
 			std::cout << "would you like to add more object press any key if not press x" << std::endl;
 			std::cin.get() >> x;
+
 		}
 		catch (std::exception e)
 		{			
